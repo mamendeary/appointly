@@ -1,0 +1,23 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body { 
+    font-family: "Inter", sans-serif; min-height: 100vh; background: #05070a; overflow: hidden; 
+}
+main {
+    background-image: 
+        linear-gradient(to right, rgba(0,0,0,0.88), rgba(0,0,0,0.58), rgba(0,0,0,0.40)),
+        url("../images/background.jpg");
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+}
